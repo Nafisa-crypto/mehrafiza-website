@@ -1,13 +1,15 @@
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom'
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import Navbar from './components/Navbar'
 import { ArrowUpRight } from 'lucide-react'
-import About from './pages/About'
-import Services from './pages/Services'
-import Projects from './pages/Projects'
-import Process from './pages/Process'
-import Contact from './pages/Contact'
 import WhatsAppButton from './components/WhatsAppButton'
+
+const About = lazy(() => import('./pages/About'))
+const Services = lazy(() => import('./pages/Services'))
+const Projects = lazy(() => import('./pages/Projects'))
+const Process = lazy(() => import('./pages/Process'))
+const Contact = lazy(() => import('./pages/Contact'))
+
 
 
 
@@ -399,14 +401,16 @@ function App() {
       <ScrollToTop />
       <Navbar />
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/services" element={<Services />} />
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/process" element={<Process />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
+      <Suspense fallback={<div className="min-h-screen bg-[#F4EFE5]" />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/process" element={<Process />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </Suspense>
       <Footer />
       <WhatsAppButton />
     </BrowserRouter>
