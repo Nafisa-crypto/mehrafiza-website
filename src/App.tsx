@@ -31,13 +31,24 @@ function Home() {
     <main className="bg-[#F4EFE5]">
 
       {/* HERO SECTION */}
-      <section
-        className="relative flex min-h-[680px] items-center bg-cover bg-center px-6 py-24 md:px-16 lg:px-24"
-        style={{
-          backgroundImage:
-            "linear-gradient(90deg, rgba(15,15,15,0.72), rgba(15,15,15,0.15)), url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=85&w=2000&auto=format&fit=crop')"
-        }}
-      >
+      <section className="relative flex min-h-[680px] items-center overflow-hidden px-6 py-24 md:px-16 lg:px-24">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop"
+          alt=""
+          aria-hidden="true"
+          fetchPriority="high"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+
+        <div
+          className="absolute inset-0"
+          style={{
+            background: 'linear-gradient(90deg, rgba(15,15,15,0.72), rgba(15,15,15,0.15))',
+          }}
+          aria-hidden="true"
+        />
 
         <div className="relative z-10 max-w-3xl text-white">
 
