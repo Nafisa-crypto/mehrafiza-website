@@ -1,5 +1,5 @@
-
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 import Navbar from './components/Navbar'
 import { ArrowUpRight } from 'lucide-react'
 import About from './pages/About'
@@ -8,6 +8,23 @@ import Projects from './pages/Projects'
 import Process from './pages/Process'
 import Contact from './pages/Contact'
 import WhatsAppButton from './components/WhatsAppButton'
+
+
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'instant',
+    })
+  }, [pathname])
+
+  return null
+}
+
 
 function Home() {
   return (
@@ -368,6 +385,7 @@ function Home() {
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
 
       <Routes>
