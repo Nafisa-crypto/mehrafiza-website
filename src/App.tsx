@@ -98,7 +98,7 @@ function Home() {
         <div className="mx-auto grid max-w-[1300px] items-center gap-12 md:grid-cols-2 md:gap-20">
 
           <div>
-            <p className="mb-6 text-xs tracking-[0.3em] text-[#C6A46B]">
+            <p className="mb-6 text-xs tracking-[0.3em] text-[#8A642F]">
               GET TO KNOW US
             </p>
 
@@ -108,15 +108,15 @@ function Home() {
               Spaces with meaning.
             </h2>
 
-            <div className="mt-7 h-[2px] w-16 bg-[#C6A46B]" />
+            <div className="mt-7 h-[2px] w-16 bg-[#8A642F]" />
 
-            <p className="mt-7 text-sm leading-8 text-[#8C8173]">
+            <p className="mt-7 text-sm leading-8 text-[#70665B]">
               At MEHRAFIZA Architects & Developers, we believe that
               every space begins with an idea and becomes meaningful
               through thoughtful design.
             </p>
 
-            <p className="mt-4 text-sm leading-8 text-[#8C8173]">
+            <p className="mt-4 text-sm leading-8 text-[#70665B]">
               Our approach brings together creativity, functionality
               and attention to detail to shape spaces that reflect
               the people who experience them.
@@ -124,7 +124,7 @@ function Home() {
 
             <Link
               to="/about"
-              className="mt-9 inline-flex items-center gap-3 border-b border-[#C6A46B] pb-2 text-xs tracking-[0.15em] text-[#171717] transition hover:text-[#C6A46B]"
+              className="mt-9 inline-flex items-center gap-3 border-b border-[#C6A46B] pb-2 text-xs tracking-[0.15em] text-[#171717] transition hover:text-[#8A642F]"
             >
               DISCOVER OUR STORY →
             </Link>
@@ -149,7 +149,7 @@ function Home() {
 
           <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
-              <p className="mb-5 text-xs tracking-[0.3em] text-[#C6A46B]">
+              <p className="mb-5 text-xs tracking-[0.3em] text-[#8A642F]">
                 OUR PORTFOLIO
               </p>
 
@@ -157,7 +157,7 @@ function Home() {
                 Selected Works
               </h2>
 
-              <p className="mt-4 max-w-lg text-sm leading-7 text-[#8C8173]">
+              <p className="mt-4 max-w-lg text-sm leading-7 text-[#70665B]">
                 A glimpse into architectural possibilities,
                 thoughtful spaces and considered design.
               </p>
@@ -165,7 +165,7 @@ function Home() {
 
             <Link
               to="/projects"
-              className="text-xs tracking-[0.15em] text-[#171717] transition hover:text-[#C6A46B]"
+              className="text-xs tracking-[0.15em] text-[#171717] transition hover:text-[#8A642F]"
             >
               VIEW ALL PROJECTS →
             </Link>
@@ -181,13 +181,13 @@ function Home() {
                   className="h-[350px] w-full object-cover transition duration-700 group-hover:scale-105"
                 />
               </div>
-              <p className="mt-6 text-xs tracking-[0.2em] text-[#C6A46B]">
+              <p className="mt-6 text-xs tracking-[0.2em] text-[#8A642F]">
                 RESIDENTIAL DESIGN
               </p>
               <h3 className="mt-2 font-serif text-2xl text-[#171717]">
                 Contemporary Living
               </h3>
-              <p className="mt-2 text-xs text-[#8C8173]">
+              <p className="mt-2 text-xs text-[#70665B]">
                 Concept imagery · Portfolio placeholder
               </p>
             </article>
@@ -200,13 +200,13 @@ function Home() {
                   className="h-[350px] w-full object-cover transition duration-700 group-hover:scale-105"
                 />
               </div>
-              <p className="mt-6 text-xs tracking-[0.2em] text-[#C6A46B]">
+              <p className="mt-6 text-xs tracking-[0.2em] text-[#8A642F]">
                 COMMERCIAL DESIGN
               </p>
               <h3 className="mt-2 font-serif text-2xl text-[#171717]">
                 Modern Architecture
               </h3>
-              <p className="mt-2 text-xs text-[#8C8173]">
+              <p className="mt-2 text-xs text-[#70665B]">
                 Concept imagery · Portfolio placeholder
               </p>
             </article>
@@ -219,13 +219,13 @@ function Home() {
                   className="h-[350px] w-full object-cover transition duration-700 group-hover:scale-105"
                 />
               </div>
-              <p className="mt-6 text-xs tracking-[0.2em] text-[#C6A46B]">
+              <p className="mt-6 text-xs tracking-[0.2em] text-[#8A642F]">
                 INTERIOR DESIGN
               </p>
               <h3 className="mt-2 font-serif text-2xl text-[#171717]">
                 Timeless Interiors
               </h3>
-              <p className="mt-2 text-xs text-[#8C8173]">
+              <p className="mt-2 text-xs text-[#70665B]">
                 Concept imagery · Portfolio placeholder
               </p>
             </article>
@@ -239,7 +239,7 @@ function Home() {
         <div className="mx-auto max-w-[1300px]">
 
           <div className="mx-auto mb-16 max-w-2xl text-center">
-            <p className="mb-5 text-xs tracking-[0.3em] text-[#C6A46B]">
+            <p className="mb-5 text-xs tracking-[0.3em] text-[#8A642F]">
               WHAT WE DO
             </p>
 
@@ -247,7 +247,7 @@ function Home() {
               Our Expertise
             </h2>
 
-            <p className="mt-5 text-sm leading-8 text-[#8C8173]">
+            <p className="mt-5 text-sm leading-8 text-[#70665B]">
               Thoughtful solutions that bring together design,
               functionality and attention to detail.
             </p>
@@ -256,7 +256,7 @@ function Home() {
           <div className="grid gap-6 md:grid-cols-3">
 
             <article className="border border-[#C6A46B]/30 bg-white p-9 transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <span className="text-sm tracking-[0.2em] text-[#C6A46B]">
+              <span className="text-sm tracking-[0.2em] text-[#8A642F]">
                 01
               </span>
 
@@ -264,19 +264,19 @@ function Home() {
                 Architectural Design
               </h3>
 
-              <p className="mt-5 text-sm leading-8 text-[#8C8173]">
+              <p className="mt-5 text-sm leading-8 text-[#70665B]">
                 Thoughtfully planned architectural spaces that
                 balance visual character, functionality and
                 the needs of everyday life.
               </p>
 
-              <p className="mt-8 text-xs tracking-widest text-[#C6A46B]">
+              <p className="mt-8 text-xs tracking-widest text-[#8A642F]">
                 DESIGN WITH PURPOSE
               </p>
             </article>
 
             <article className="border border-[#C6A46B]/30 bg-white p-9 transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <span className="text-sm tracking-[0.2em] text-[#C6A46B]">
+              <span className="text-sm tracking-[0.2em] text-[#8A642F]">
                 02
               </span>
 
@@ -284,19 +284,19 @@ function Home() {
                 Interior Design
               </h3>
 
-              <p className="mt-5 text-sm leading-8 text-[#8C8173]">
+              <p className="mt-5 text-sm leading-8 text-[#70665B]">
                 Carefully considered interiors that combine
                 materials, lighting, comfort and timeless
                 visual appeal.
               </p>
 
-              <p className="mt-8 text-xs tracking-widest text-[#C6A46B]">
+              <p className="mt-8 text-xs tracking-widest text-[#8A642F]">
                 BEAUTY IN DETAIL
               </p>
             </article>
 
             <article className="border border-[#C6A46B]/30 bg-white p-9 transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <span className="text-sm tracking-[0.2em] text-[#C6A46B]">
+              <span className="text-sm tracking-[0.2em] text-[#8A642F]">
                 03
               </span>
 
@@ -304,13 +304,13 @@ function Home() {
                 Planning & Visualisation
               </h3>
 
-              <p className="mt-5 text-sm leading-8 text-[#8C8173]">
+              <p className="mt-5 text-sm leading-8 text-[#70665B]">
                 Design development, spatial planning and
                 visual presentations to help bring ideas
                 closer to reality.
               </p>
 
-              <p className="mt-8 text-xs tracking-widest text-[#C6A46B]">
+              <p className="mt-8 text-xs tracking-widest text-[#8A642F]">
                 IDEAS INTO FORM
               </p>
             </article>
@@ -367,7 +367,7 @@ function Home() {
       {/* FINAL CALL TO ACTION */}
       <section className="bg-[#F4EFE5] px-6 py-24 text-center md:px-16">
         <div className="mx-auto max-w-3xl">
-          <p className="mb-6 text-xs tracking-[0.3em] text-[#8C8173]">
+          <p className="mb-6 text-xs tracking-[0.3em] text-[#70665B]">
             LET'S CREATE SOMETHING MEANINGFUL
           </p>
 
@@ -375,7 +375,7 @@ function Home() {
             Have a vision for your space?
           </h2>
 
-          <p className="mx-auto mt-6 max-w-xl text-sm leading-8 text-[#8C8173]">
+          <p className="mx-auto mt-6 max-w-xl text-sm leading-8 text-[#70665B]">
             Every remarkable space begins with an idea.
             Let's discuss yours and explore what's possible.
           </p>
@@ -468,7 +468,7 @@ function Footer() {
 
         </div>
 
-        <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-white/40 md:flex-row">
+        <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-white/70 md:flex-row">
           <p>© {new Date().getFullYear()} MEHRAFIZA. All rights reserved.</p>
           <p>MEHRAFIZA ARCHITECTS & DEVELOPERS</p>
         </div>
