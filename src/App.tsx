@@ -33,7 +33,7 @@ function Home() {
       {/* HERO SECTION */}
       <section className="relative flex min-h-[680px] items-center overflow-hidden px-6 py-24 md:px-16 lg:px-24">
         <img
-          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop"
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=70&w=1400&auto=format&fit=crop"
           alt=""
           aria-hidden="true"
           fetchPriority="high"
